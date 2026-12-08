@@ -122,8 +122,7 @@ function render_placeholder(string $title, string $description): void
     echo '<section class="dash-content">';
     echo '<h1>' . e($title) . '</h1>';
     echo '<div class="placeholder"><span class="placeholder-icon" aria-hidden="true">🛠️</span>';
-    echo '<p>' . e($description) . '</p>';
-    echo '<p class="muted">Η λειτουργία θα υλοποιηθεί στο Β΄ Μέρος της εργασίας.</p></div>';
+    echo '<p>' . e($description) . '</p></div>';
     echo '</section></div>';
     require __DIR__ . '/footer.php';
 }
