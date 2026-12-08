@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Παιδική γωνιά">
+  <rect width="400" height="240" fill="#e8f3ee"/><rect y="185" width="400" height="55" fill="#f6c667"/>
+  <g opacity=".5" fill="#1f6f5c"><circle cx="40" cy="40" r="6"/><circle cx="360" cy="30" r="8"/><circle cx="320" cy="90" r="5"/><circle cx="80" cy="110" r="5"/></g>
+  <path d="M60 20 Q200 -10 340 20" stroke="#b42318" stroke-width="3" fill="none"/>
+  <g fill="#b42318"><polygon points="90,14 100,34 110,12"/><polygon points="150,4 160,24 170,3" fill="#2b4c7e"/><polygon points="230,3 240,24 250,4" fill="#1f6f5c"/><polygon points="290,12 300,34 310,14" fill="#b54708"/></g>
+  <ellipse cx="110" cy="195" rx="70" ry="28" fill="#b54708"/><ellipse cx="290" cy="198" rx="64" ry="26" fill="#2b4c7e"/>
+  <rect x="160" y="60" width="80" height="120" rx="8" fill="#8a3b12"/>
+  <g fill="#fbf8f3"><rect x="170" y="72" width="60" height="4"/><rect x="170" y="112" width="60" height="4"/><rect x="170" y="152" width="60" height="4"/></g>
+  <g><rect x="172" y="84" width="10" height="28" fill="#f6c667"/><rect x="186" y="88" width="10" height="24" fill="#1f6f5c"/><rect x="200" y="84" width="12" height="28" fill="#b42318"/><rect x="216" y="90" width="10" height="22" fill="#cfe6f2"/>
+     <rect x="174" y="124" width="12" height="28" fill="#2b4c7e"/><rect x="190" y="128" width="10" height="24" fill="#f6c667"/><rect x="204" y="124" width="10" height="28" fill="#e8f3ee"/></g>
+  <path d="M60 150 l40 -12 l40 12 v28 l-40 -12 l-40 12z" fill="#fbf8f3" stroke="#8a3b12" stroke-width="2"/>
+  <circle cx="300" cy="140" r="20" fill="#f6c667"/><path d="M290 140 a10 10 0 0 0 20 0" stroke="#1f2a37" stroke-width="2" fill="none"/><circle cx="293" cy="134" r="2" fill="#1f2a37"/><circle cx="307" cy="134" r="2" fill="#1f2a37"/>
+</svg>

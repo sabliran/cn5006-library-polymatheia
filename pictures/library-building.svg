@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-label="Νεοκλασικό κτίριο βιβλιοθήκης">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6f2"/><stop offset="1" stop-color="#f6efe4"/></linearGradient></defs>
+  <rect width="560" height="420" fill="url(#sky)"/>
+  <circle cx="470" cy="80" r="34" fill="#f6c667" opacity=".9"/>
+  <ellipse cx="90" cy="360" rx="70" ry="50" fill="#5e8f5a"/><ellipse cx="480" cy="360" rx="80" ry="55" fill="#5e8f5a"/>
+  <rect x="0" y="372" width="560" height="48" fill="#cdbfa8"/>
+  <polygon points="100,150 280,80 460,150" fill="#efe6d8" stroke="#b8a88f" stroke-width="3"/>
+  <polygon points="160,140 280,98 400,140" fill="#e2d6c3"/>
+  <circle cx="280" cy="124" r="12" fill="#8a3b12"/>
+  <rect x="100" y="150" width="360" height="16" fill="#e2d6c3" stroke="#b8a88f" stroke-width="2"/>
+  <rect x="112" y="166" width="336" height="180" fill="#f4ede2"/>
+  <g fill="#fbf8f3" stroke="#c9b99f" stroke-width="2">
+    <rect x="125" y="170" width="22" height="176"/><rect x="185" y="170" width="22" height="176"/>
+    <rect x="245" y="170" width="22" height="176"/><rect x="293" y="170" width="22" height="176"/>
+    <rect x="353" y="170" width="22" height="176"/><rect x="413" y="170" width="22" height="176"/>
+  </g>
+  <rect x="267" y="250" width="26" height="96" fill="#6c2c0b"/>
+  <g fill="#9cc3d6" stroke="#8a7a62" stroke-width="2">
+    <rect x="155" y="200" width="22" height="40"/><rect x="215" y="200" width="22" height="40"/>
+    <rect x="323" y="200" width="22" height="40"/><rect x="383" y="200" width="22" height="40"/>
+    <rect x="155" y="270" width="22" height="40"/><rect x="215" y="270" width="22" height="40"/>
+    <rect x="323" y="270" width="22" height="40"/><rect x="383" y="270" width="22" height="40"/>
+  </g>
+  <rect x="90" y="346" width="380" height="10" fill="#d8cbb5"/><rect x="80" y="356" width="400" height="10" fill="#cdbfa8"/><rect x="70" y="366" width="420" height="8" fill="#c2b29a"/>
+  <rect x="196" y="152" width="168" height="12" rx="2" fill="#8a3b12"/>
+  <text x="280" y="162" font-family="Georgia,serif" font-size="10" fill="#fbf8f3" text-anchor="middle" letter-spacing="3">ΠΟΛΥΜΑΘΕΙΑ</text>
+</svg>
