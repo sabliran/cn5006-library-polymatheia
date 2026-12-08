@@ -22,7 +22,6 @@ require __DIR__ . '/includes/dashboard-menu.php';
             <?php foreach ($menu as $file => $label): ?>
                 <a class="tile" href="<?= e($file) ?>">
                     <span class="tile-title"><?= e($label) ?></span>
-                    <span class="tile-note">Β΄ Μέρος</span>
                 </a>
             <?php endforeach; ?>
         </div>
