@@ -20,8 +20,6 @@ $current   = basename($_SERVER['SCRIPT_NAME']);
     <meta name="description" content="Δημοτική Βιβλιοθήκη Πολυμάθεια — κατάλογος, κρατήσεις και δανεισμοί βιβλίων online.">
     <title><?= e($pageTitle) ?> · Πολυμάθεια</title>
     <link rel="icon" href="pictures/logo.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap">
     <?php if ($loadMap): ?>
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
               integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
